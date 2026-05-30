@@ -46,7 +46,7 @@ This project allows users to add, search, display, and remove student records al
 ## Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/student-management-system.git
+git clone https://github.com/Mehrabhussein1/STUDENT-MANAGEMENT-SYSTEM.git
 ```
 
 ---

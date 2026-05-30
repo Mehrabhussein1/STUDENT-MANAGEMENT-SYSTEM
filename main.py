@@ -29,6 +29,7 @@ class Student:
         total_marks= (self.bangla1 + self.bangla2 + self.biology1 + self.biology2 + self.physics1 + self.physics2 + self.english1 + self.english2 + self.chemistry1 + self.chemistry2 + self.highermath1 + self.highermath2 + self.ict)
         return total_marks
 
+
     def calculate_average(self):
         average = (self.total_marks/13)
         return average
